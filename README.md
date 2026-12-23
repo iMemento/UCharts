@@ -10,3 +10,8 @@ Full source code
 Easy to use
 
 I also published this asset on Unity Asset Store, If you love this project, [Buy me a coffee](https://assetstore.unity.com/packages/tools/gui/ucharts-95073)
+
+## License
+
+UCharts is licensed under [MITNC-1.0](LICENSE). The bundled Bowlby One font
+remains under the [SIL Open Font License 1.1](UCharts/Assets/UCharts/Fonts/Bowlby_One/OFL.txt).
