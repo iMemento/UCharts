@@ -1,4 +1,7 @@
 # UCharts
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 UCharts allows creating radar charts, pie charts, half pie chart in your Unity3d Games.
 
 <img src="https://github.com/iMemento/UCharts/blob/master/Images/0.gif" width="600" height="360"/>
